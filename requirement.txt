@@ -1,0 +1,12 @@
+torch
+meshio
+pydantic
+loguru
+imageio
+gsplat
+open3d
+open_clip_torch
+pytod
+transformers
+torchmetrics
+accelerate

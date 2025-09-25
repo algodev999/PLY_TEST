@@ -1,0 +1,34 @@
+# Ignore node_modules directory (commonly in JavaScript projects)
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore environment variable files
+.env
+.venv
+
+# Ignore build output folders
+/dist/
+/build/
+
+# Ignore temporary files
+*.tmp
+*.swp
+.ply
+.pt
+.png
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore IDE/editor folders and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
